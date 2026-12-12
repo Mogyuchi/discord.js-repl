@@ -29,7 +29,7 @@
     "eslint": "9.39.5",
     "globals": "17.14.0"
   },
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "pnpm@10.34.10",
   "pnpm": {
     "onlyBuiltDependencies": [
       "@discordjs/uws"
